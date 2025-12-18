@@ -20,30 +20,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6d6cc609-03d4-43b8-af90-2b3dbf4bb799" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/ApplicationB/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/Program.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationB/bin/Debug/net8.0/ApplicationB.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/bin/Debug/net8.0/ApplicationB.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationB/bin/Debug/net8.0/ApplicationB.exe" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/bin/Debug/net8.0/ApplicationB.exe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationB/bin/Debug/net8.0/ApplicationB.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/bin/Debug/net8.0/ApplicationB.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.AssemblyInfo.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.csproj.AssemblyReference.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/apphost.exe" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/apphost.exe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ref/ApplicationB.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ref/ApplicationB.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/refint/ApplicationB.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/refint/ApplicationB.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationC/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/Program.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationC/bin/Debug/net8.0/ApplicationC.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/bin/Debug/net8.0/ApplicationC.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationC/bin/Debug/net8.0/ApplicationC.exe" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/bin/Debug/net8.0/ApplicationC.exe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationC/bin/Debug/net8.0/ApplicationC.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/bin/Debug/net8.0/ApplicationC.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.AssemblyInfo.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.csproj.AssemblyReference.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/apphost.exe" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/apphost.exe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ref/ApplicationC.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ref/ApplicationC.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/refint/ApplicationC.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/refint/ApplicationC.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.context-propagation-lab/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.context-propagation-lab/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -56,6 +34,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "LeoGCRocha"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "git@github.com:LeoGCRocha/context-propagation-lab.git",
+    "accountId": "538673d2-e136-473e-855f-e101d73a122f"
+  }
+}]]></component>
   <component name="HighlightingSettingsPerFile">
     <setting file="file://$PROJECT_DIR$/ApplicationA/Observability/Source.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/ApplicationB/Infra/RabbitMqConsumer.cs" root0="FORCE_HIGHLIGHTING" />
@@ -368,7 +358,7 @@
       <workItem from="1766062419120" duration="10769000" />
       <workItem from="1766079886124" duration="220000" />
       <workItem from="1766080395517" duration="3350000" />
-      <workItem from="1766093131372" duration="3473000" />
+      <workItem from="1766093131372" duration="4868000" />
     </task>
     <servers />
   </component>
