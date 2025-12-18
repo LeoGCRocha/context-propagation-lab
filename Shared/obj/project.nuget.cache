@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "PyJKcW0FfOU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\leonardo.gideao\\dev\\projects\\context-propagation-lab\\Shared\\Shared.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\leonardo.gideao\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.1\\microsoft.extensions.dependencyinjection.10.0.1.nupkg.sha512",
+    "C:\\Users\\leonardo.gideao\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.1\\microsoft.extensions.dependencyinjection.abstractions.10.0.1.nupkg.sha512",
+    "C:\\Users\\leonardo.gideao\\.nuget\\packages\\microsoft.extensions.options\\10.0.1\\microsoft.extensions.options.10.0.1.nupkg.sha512",
+    "C:\\Users\\leonardo.gideao\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.1\\microsoft.extensions.primitives.10.0.1.nupkg.sha512",
+    "C:\\Users\\leonardo.gideao\\.nuget\\packages\\rabbitmq.client\\6.0.0\\rabbitmq.client.6.0.0.nupkg.sha512",
+    "C:\\Users\\leonardo.gideao\\.nuget\\packages\\system.memory\\4.5.4\\system.memory.4.5.4.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "wqtXSL2s1lEcDk8YdFNy713O8rkc7svtMYFruKzPFjo=",
+  "Source": "ApplicationA",
+  "BasePath": "_content/ApplicationA",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
