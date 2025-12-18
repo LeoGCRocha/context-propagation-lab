@@ -4,6 +4,7 @@ using RabbitMQ.Client;
 using System.Text.Json;
 using Microsoft.Extensions.Options;
 using OpenTelemetry.Context.Propagation;
+using Shared.Infra.Interfaces;
 using Shared.Observability;
 
 namespace Shared.Infra;

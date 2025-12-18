@@ -1,32 +1,13 @@
-using ApplicationA.Observability;
 using Shared.Dtos;
 using Shared.Infra;
-using RabbitMQ.Client;
-using Microsoft.AspNetCore.Mvc;
 using Shared.Observability;
+using Shared.Infra.Interfaces;
+using Microsoft.AspNetCore.Mvc;
+using ApplicationA.Observability;
 
 var builder = WebApplication.CreateBuilder(args);
 
-builder.Services.Configure<RabbitMqOptions>(
-    builder.Configuration.GetSection("RabbitMq")
-);
-
-builder.Services.AddSingleton<ConnectionFactory>(sp =>
-    {
-        var configuration = sp.GetRequiredService<IConfiguration>();
-        var connectionString = configuration.GetConnectionString("rmq");
-
-        if (connectionString is null)
-            throw new ArgumentNullException($"Was expected a RMQ connection string");
-
-        return new ConnectionFactory()
-        {
-            Uri = new Uri(connectionString)
-        };
-    }
-);
-
-builder.Services.AddScoped(typeof(IRabbitMqProducer<>), typeof(RabbitMqProducer<>));
+builder.Services.AddRabbitMq(builder.Configuration);
 builder.Services.ConfigureOpenTelemetry(Source.ApplicationASource);
 
 var app = builder.Build();

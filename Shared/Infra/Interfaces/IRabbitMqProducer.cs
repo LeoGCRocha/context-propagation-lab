@@ -1,6 +1,6 @@
 using System.Diagnostics;
 
-namespace Shared.Infra;
+namespace Shared.Infra.Interfaces;
 
 public interface IRabbitMqProducer<in T> where T : class
 {
