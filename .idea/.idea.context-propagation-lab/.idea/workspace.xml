@@ -20,30 +20,16 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="6d6cc609-03d4-43b8-af90-2b3dbf4bb799" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/ApplicationB/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/Program.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationB/bin/Debug/net8.0/ApplicationB.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/bin/Debug/net8.0/ApplicationB.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationB/bin/Debug/net8.0/ApplicationB.exe" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/bin/Debug/net8.0/ApplicationB.exe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationB/bin/Debug/net8.0/ApplicationB.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/bin/Debug/net8.0/ApplicationB.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AppHost/obj/Debug/net8.0/AppHost.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AppHost/obj/Debug/net8.0/AppHost.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AppHost/obj/Debug/net8.0/AppHost.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/AppHost/obj/Debug/net8.0/AppHost.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationA/obj/Debug/net8.0/ApplicationA.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationA/obj/Debug/net8.0/ApplicationA.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationA/obj/Debug/net8.0/ApplicationA.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationA/obj/Debug/net8.0/ApplicationA.AssemblyInfoInputs.cache" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.AssemblyInfo.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.csproj.AssemblyReference.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/apphost.exe" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/apphost.exe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ref/ApplicationB.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ref/ApplicationB.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/refint/ApplicationB.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/refint/ApplicationB.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationC/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/Program.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationC/bin/Debug/net8.0/ApplicationC.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/bin/Debug/net8.0/ApplicationC.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationC/bin/Debug/net8.0/ApplicationC.exe" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/bin/Debug/net8.0/ApplicationC.exe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationC/bin/Debug/net8.0/ApplicationC.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/bin/Debug/net8.0/ApplicationC.pdb" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.AssemblyInfo.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.csproj.AssemblyReference.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.pdb" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/apphost.exe" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/apphost.exe" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ref/ApplicationC.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ref/ApplicationC.dll" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/refint/ApplicationC.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/refint/ApplicationC.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shared/obj/Debug/net8.0/Shared.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Shared/obj/Debug/net8.0/Shared.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shared/obj/Debug/net8.0/Shared.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Shared/obj/Debug/net8.0/Shared.AssemblyInfoInputs.cache" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -368,7 +354,7 @@
       <workItem from="1766062419120" duration="10769000" />
       <workItem from="1766079886124" duration="220000" />
       <workItem from="1766080395517" duration="3350000" />
-      <workItem from="1766093131372" duration="3473000" />
+      <workItem from="1766093131372" duration="3952000" />
     </task>
     <servers />
   </component>
