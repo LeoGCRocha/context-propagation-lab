@@ -19,7 +19,111 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6d6cc609-03d4-43b8-af90-2b3dbf4bb799" name="Changes" comment="" />
+    <list default="true" id="6d6cc609-03d4-43b8-af90-2b3dbf4bb799" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ApplicationA/Observability/Source.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ApplicationB/Observability/Source.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ApplicationC/Observability/Source.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Shared/Infra/MessageBase.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Shared/Observability/ContextPropagationExtensions.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Shared/Observability/ObservabilityExtensions.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.context-propagation-lab/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.context-propagation-lab/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AppHost/bin/Debug/net8.0/AppHost.dll" beforeDir="false" afterPath="$PROJECT_DIR$/AppHost/bin/Debug/net8.0/AppHost.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AppHost/bin/Debug/net8.0/AppHost.exe" beforeDir="false" afterPath="$PROJECT_DIR$/AppHost/bin/Debug/net8.0/AppHost.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AppHost/bin/Debug/net8.0/AppHost.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/AppHost/bin/Debug/net8.0/AppHost.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AppHost/obj/Debug/net8.0/AppHost.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/AppHost/obj/Debug/net8.0/AppHost.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AppHost/obj/Debug/net8.0/AppHost.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/AppHost/obj/Debug/net8.0/AppHost.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AppHost/obj/Debug/net8.0/AppHost.dll" beforeDir="false" afterPath="$PROJECT_DIR$/AppHost/obj/Debug/net8.0/AppHost.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AppHost/obj/Debug/net8.0/AppHost.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/AppHost/obj/Debug/net8.0/AppHost.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AppHost/obj/Debug/net8.0/apphost.exe" beforeDir="false" afterPath="$PROJECT_DIR$/AppHost/obj/Debug/net8.0/apphost.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AppHost/obj/Debug/net8.0/ref/AppHost.dll" beforeDir="false" afterPath="$PROJECT_DIR$/AppHost/obj/Debug/net8.0/ref/AppHost.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AppHost/obj/Debug/net8.0/refint/AppHost.dll" beforeDir="false" afterPath="$PROJECT_DIR$/AppHost/obj/Debug/net8.0/refint/AppHost.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/AppHost/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/AppHost/obj/rider.project.restore.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationA/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationA/Program.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationA/bin/Debug/net8.0/ApplicationA.deps.json" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationA/bin/Debug/net8.0/ApplicationA.deps.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationA/bin/Debug/net8.0/ApplicationA.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationA/bin/Debug/net8.0/ApplicationA.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationA/bin/Debug/net8.0/ApplicationA.exe" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationA/bin/Debug/net8.0/ApplicationA.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationA/bin/Debug/net8.0/ApplicationA.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationA/bin/Debug/net8.0/ApplicationA.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationA/bin/Debug/net8.0/Shared.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationA/bin/Debug/net8.0/Shared.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationA/bin/Debug/net8.0/Shared.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationA/bin/Debug/net8.0/Shared.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationA/obj/ApplicationA.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationA/obj/ApplicationA.csproj.nuget.dgspec.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationA/obj/ApplicationA.csproj.nuget.g.targets" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationA/obj/ApplicationA.csproj.nuget.g.targets" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationA/obj/Debug/net8.0/ApplicationA.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationA/obj/Debug/net8.0/ApplicationA.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationA/obj/Debug/net8.0/ApplicationA.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationA/obj/Debug/net8.0/ApplicationA.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationA/obj/Debug/net8.0/ApplicationA.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationA/obj/Debug/net8.0/ApplicationA.assets.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationA/obj/Debug/net8.0/ApplicationA.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationA/obj/Debug/net8.0/ApplicationA.csproj.AssemblyReference.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationA/obj/Debug/net8.0/ApplicationA.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationA/obj/Debug/net8.0/ApplicationA.csproj.CoreCompileInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationA/obj/Debug/net8.0/ApplicationA.csproj.FileListAbsolute.txt" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationA/obj/Debug/net8.0/ApplicationA.csproj.FileListAbsolute.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationA/obj/Debug/net8.0/ApplicationA.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationA/obj/Debug/net8.0/ApplicationA.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationA/obj/Debug/net8.0/ApplicationA.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationA/obj/Debug/net8.0/ApplicationA.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationA/obj/Debug/net8.0/apphost.exe" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationA/obj/Debug/net8.0/apphost.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationA/obj/Debug/net8.0/ref/ApplicationA.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationA/obj/Debug/net8.0/ref/ApplicationA.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationA/obj/Debug/net8.0/refint/ApplicationA.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationA/obj/Debug/net8.0/refint/ApplicationA.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationA/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationA/obj/project.assets.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationA/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationA/obj/project.nuget.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationA/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationA/obj/rider.project.restore.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationB/appsettings.json" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/appsettings.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationB/bin/Debug/net8.0/ApplicationB.deps.json" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/bin/Debug/net8.0/ApplicationB.deps.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationB/bin/Debug/net8.0/ApplicationB.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/bin/Debug/net8.0/ApplicationB.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationB/bin/Debug/net8.0/ApplicationB.exe" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/bin/Debug/net8.0/ApplicationB.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationB/bin/Debug/net8.0/ApplicationB.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/bin/Debug/net8.0/ApplicationB.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationB/bin/Debug/net8.0/Shared.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/bin/Debug/net8.0/Shared.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationB/bin/Debug/net8.0/Shared.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/bin/Debug/net8.0/Shared.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationB/bin/Debug/net8.0/appsettings.json" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/bin/Debug/net8.0/appsettings.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/ApplicationB.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/ApplicationB.csproj.nuget.dgspec.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/ApplicationB.csproj.nuget.g.targets" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/ApplicationB.csproj.nuget.g.targets" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.assets.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.csproj.AssemblyReference.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.csproj.CoreCompileInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.csproj.FileListAbsolute.txt" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.csproj.FileListAbsolute.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ApplicationB.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/apphost.exe" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/apphost.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ref/ApplicationB.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/ref/ApplicationB.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/refint/ApplicationB.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/Debug/net8.0/refint/ApplicationB.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/project.assets.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/project.nuget.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationB/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationB/obj/rider.project.restore.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationC/appsettings.json" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/appsettings.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationC/bin/Debug/net8.0/ApplicationC.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/bin/Debug/net8.0/ApplicationC.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationC/bin/Debug/net8.0/ApplicationC.exe" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/bin/Debug/net8.0/ApplicationC.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationC/bin/Debug/net8.0/ApplicationC.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/bin/Debug/net8.0/ApplicationC.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationC/bin/Debug/net8.0/appsettings.json" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/bin/Debug/net8.0/appsettings.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.csproj.CoreCompileInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ApplicationC.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/apphost.exe" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/apphost.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ref/ApplicationC.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/ref/ApplicationC.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/refint/ApplicationC.dll" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/obj/Debug/net8.0/refint/ApplicationC.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ApplicationC/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/ApplicationC/obj/rider.project.restore.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shared/Dtos/MessageDto.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Shared/Dtos/MessageDto.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shared/Infra/IRabbitMqProducer.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Shared/Infra/IRabbitMqProducer.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shared/Infra/RabbitMqProducer.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Shared/Infra/RabbitMqProducer.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shared/Shared.csproj" beforeDir="false" afterPath="$PROJECT_DIR$/Shared/Shared.csproj" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shared/bin/Debug/net8.0/Shared.deps.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shared/bin/Debug/net8.0/Shared.deps.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shared/bin/Debug/net8.0/Shared.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Shared/bin/Debug/net8.0/Shared.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shared/bin/Debug/net8.0/Shared.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/Shared/bin/Debug/net8.0/Shared.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shared/obj/Debug/net8.0/Shared.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Shared/obj/Debug/net8.0/Shared.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shared/obj/Debug/net8.0/Shared.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Shared/obj/Debug/net8.0/Shared.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shared/obj/Debug/net8.0/Shared.assets.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Shared/obj/Debug/net8.0/Shared.assets.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shared/obj/Debug/net8.0/Shared.csproj.AssemblyReference.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Shared/obj/Debug/net8.0/Shared.csproj.AssemblyReference.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shared/obj/Debug/net8.0/Shared.csproj.CoreCompileInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Shared/obj/Debug/net8.0/Shared.csproj.CoreCompileInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shared/obj/Debug/net8.0/Shared.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Shared/obj/Debug/net8.0/Shared.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shared/obj/Debug/net8.0/Shared.pdb" beforeDir="false" afterPath="$PROJECT_DIR$/Shared/obj/Debug/net8.0/Shared.pdb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shared/obj/Debug/net8.0/ref/Shared.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Shared/obj/Debug/net8.0/ref/Shared.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shared/obj/Debug/net8.0/refint/Shared.dll" beforeDir="false" afterPath="$PROJECT_DIR$/Shared/obj/Debug/net8.0/refint/Shared.dll" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shared/obj/Shared.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shared/obj/Shared.csproj.nuget.dgspec.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shared/obj/Shared.csproj.nuget.g.targets" beforeDir="false" afterPath="$PROJECT_DIR$/Shared/obj/Shared.csproj.nuget.g.targets" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shared/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shared/obj/project.assets.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shared/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Shared/obj/project.nuget.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shared/obj/project.packagespec.json" beforeDir="false" afterPath="$PROJECT_DIR$/Shared/obj/project.packagespec.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shared/obj/rider.project.model.nuget.info" beforeDir="false" afterPath="$PROJECT_DIR$/Shared/obj/rider.project.model.nuget.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Shared/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/Shared/obj/rider.project.restore.info" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -28,13 +132,22 @@
   <component name="DpaMonitoringSettings">
     <option name="firstShow" value="false" />
   </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
   <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/ApplicationA/Observability/Source.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/ApplicationB/MessageHandler.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/ApplicationB/Observability/Source.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/ApplicationC/Observability/Source.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Shared/Dtos/MessageDto.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Shared/Handler/IMessageHandler.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Shared/Infra/IRabbitMqProducer.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Shared/Infra/MessageBase.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Shared/Infra/RabbitMqOptions.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Shared/Infra/RabbitMqProducer.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Shared/Observability/ContextPropagationExtensions.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Shared/Observability/ObservabilityExtensions.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="KubernetesApiPersistence"><![CDATA[{}]]></component>
   <component name="KubernetesApiProvider"><![CDATA[{
@@ -45,6 +158,9 @@
   &quot;associatedIndex&quot;: 3
 }</component>
   <component name="ProjectId" id="371AEoQsjp13VHUfTTZYCSiIwkq" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -56,6 +172,7 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "git-widget-placeholder": "master",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -319,7 +436,7 @@
       <updated>1766060095830</updated>
       <workItem from="1766060097516" duration="1056000" />
       <workItem from="1766061208617" duration="1131000" />
-      <workItem from="1766062419120" duration="6642000" />
+      <workItem from="1766062419120" duration="9935000" />
     </task>
     <servers />
   </component>

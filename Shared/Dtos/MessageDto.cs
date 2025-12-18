@@ -1,17 +1,9 @@
+using Shared.Infra;
+
 namespace Shared.Dtos;
 
-public record MessageDto
+public class MessageDto(string message, string origin) : MessageBase
 {
-    public Guid Id { get; set; }
-    public string Message { get; set; }
-    public string Origin{ get; set; }
-
-    private MessageDto() {}
-
-    public MessageDto(string message, string origin)
-    {
-        Id = Guid.NewGuid();
-        Message = message;
-        Origin = origin;
-    }
+    public string Message { get; set; } = message;
+    public string Origin{ get; set; } = origin;
 }

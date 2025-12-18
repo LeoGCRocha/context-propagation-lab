@@ -1,7 +1,9 @@
+using ApplicationA.Observability;
 using Shared.Dtos;
 using Shared.Infra;
 using RabbitMQ.Client;
 using Microsoft.AspNetCore.Mvc;
+using Shared.Observability;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -25,13 +27,17 @@ builder.Services.AddSingleton<ConnectionFactory>(sp =>
 );
 
 builder.Services.AddScoped(typeof(IRabbitMqProducer<>), typeof(RabbitMqProducer<>));
+builder.Services.ConfigureOpenTelemetry(Source.ApplicationASource);
 
 var app = builder.Build();
 
 app.MapPost("/message",
     async ([FromServices] IRabbitMqProducer<MessageDto> producer, [FromBody] MessageDto messageInput) =>
     {
-        await producer.PublishAsync(messageInput);
+        using var activity = Source.ApplicationASource.StartActivity("Starting the request");
+        
+        await producer.PublishAsync(messageInput, Source.ApplicationASource);
+        
         return Results.Created();
     });
 
