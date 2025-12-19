@@ -6,40 +6,16 @@ A hands-on .NET 8 laboratory demonstrating **distributed tracing context propaga
 
 This lab implements a distributed system with three applications communicating asynchronously via RabbitMQ, where trace context is propagated through message headers to maintain observability across service boundaries.
 
-```mermaid
-sequenceDiagram
-    autonumber
-    participant User
-    participant A as Application A<br/>(Producer)
-    participant QueueA as RabbitMQ<br/>Queue A
-    participant B as Application B<br/>(Consumer/Producer)
-    participant QueueB as RabbitMQ<br/>Queue B
-    participant C as Application C<br/>(Consumer)
-
-    User->>A: POST /message
-    activate A
-    Note over A: Start Activity<br/>(trace-id generated)
-    A->>A: Inject trace context<br/>into message headers
-    A->>QueueA: Publish message<br/>(with traceparent header)
-    deactivate A
-    A-->>User: 201 Created
-
-    QueueA->>B: Consume message
-    activate B
-    Note over B: Extract trace context<br/>from headers
-    Note over B: Create child Activity<br/>(same trace-id)
-    B->>B: Process message<br/>(5s delay)
-    B->>B: Inject trace context<br/>into new message
-    B->>QueueB: Publish message<br/>(with traceparent header)
-    deactivate B
-
-    QueueB->>C: Consume message
-    activate C
-    Note over C: Extract trace context<br/>from headers
-    Note over C: Create child Activity<br/>(same trace-id)
-    C->>C: Process message<br/>(3.5s delay)
-    Note over C: Trace complete ✓
-    deactivate C
+```
+┌─────────────────┐     Queue A      ┌─────────────────┐     Queue B      ┌─────────────────┐
+│  Application A  │ ───────────────► │  Application B  │ ───────────────► │  Application C  │
+│   (Producer)    │                  │    (Consumer/   │                  │   (Consumer)    │
+│                 │                  │     Producer)   │                  │                 │
+└─────────────────┘                  └─────────────────┘                  └─────────────────┘
+       │                                    │                                    │
+       └────────────────────────────────────┴────────────────────────────────────┘
+                                    Trace Context
+                              (Propagated via Headers)
 ```
 
 ## 📁 Project Structure
